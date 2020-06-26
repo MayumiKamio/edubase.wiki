@@ -14,3 +14,11 @@
 ーUPDATE「休み時間」  
 ーUPDATE「HR」  
 ーUPDATE「理科実験」  
+
+## 入力の手引き
+
+**入力方法**
+[https://docs.google.com/document/d/17AXv_ayTbXNnnx9jS-mvT9KCjxUdywDyvS9IclqgOxI/edit?usp=sharing](https://docs.google.com/document/d/17AXv_ayTbXNnnx9jS-mvT9KCjxUdywDyvS9IclqgOxI/edit?usp=sharing)
+
+**入力用Google form**
+[https://forms.gle/3143Ae4uzoXwtDQu6](https://forms.gle/3143Ae4uzoXwtDQu6)
